@@ -28,4 +28,8 @@ public class TaskSearchRequest {
     private TaskSortField sortBy = TaskSortField.CREATED_AT; 
 
     private Sort.Direction direction = Sort.Direction.DESC;
+
+    private Integer page = 0; 
+    
+    private Integer size = 10; 
 }
