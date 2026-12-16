@@ -94,13 +94,9 @@ public class TaskService {
     public Task createTask(
         CreateTaskRequest request
     ) {
-        Task task = taskMapper.toEntity(request);
-
-        task.setId(UUID.randomUUID());
-        task.setCreatedAt(Instant.now());
-        task.setUpdatedAt(Instant.now());
-
-        return taskRepository.save(task);
+        return taskRepository.save(
+            taskMapper.toEntity(request)
+        );
     }
 
     public Task updateTask(
