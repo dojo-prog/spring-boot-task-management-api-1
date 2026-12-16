@@ -8,11 +8,11 @@ import com.doj0.task_management_api.domain.enums.TaskPriority;
 import com.doj0.task_management_api.domain.enums.TaskStatus;
 import com.doj0.task_management_api.domain.enums.sorting.TaskSortField;
 
-import lombok.AllArgsConstructor;
 import lombok.Getter;
+import lombok.Setter;
 
 @Getter
-@AllArgsConstructor
+@Setter
 public class TaskSearchRequest {
 
     private String keyword; 
